@@ -1,0 +1,73 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-image: url(".jpg");
+    background-size: cover;       /* Fit screen */
+    background-position: center;  /* Center image */
+    background-repeat: no-repeat; /* No repeat */
+    height: 100vh;
+    margin: 0;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("smiley.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Overlay layer */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* dull effect */
+    z-index: -1;
+}
+
+.calculator {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 45px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddd;
+}
+
+.zero {
+    grid-column: span 2;
+}
